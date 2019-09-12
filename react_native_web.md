@@ -17,10 +17,13 @@ react-native-web: `^0.11.7`
 end Date: 2019-9-12
 
 ---
+
 ---
 
 <br />
-# 微信公众号(h5)
+
+## 微信公众号(h5)
+
 react-native-web 生成 h5 需要添加哪些库?
 
 webpack 打包需要哪些库，进行支持运行？
@@ -28,11 +31,13 @@ webpack 打包需要哪些库，进行支持运行？
 ---
 
 ### [react-native-web](https://github.com/necolas/react-native-web)
+
 ```sh
 yarn add react-native-web
 ```
 
 <br />
+
 ### [webpack](https://github.com/webpack/webpack)
 ```sh
 yarn add webpack --dev
@@ -45,6 +50,7 @@ yarn add react-native-web-image-loader --dev
 ```
 
 <br />
+
 ### [webpack-merge](https://github.com/survivejs/webpack-merge) (对多个`Webpack配置`进行合并)
 ```sh
 yarn add webpack-merge  --dev
@@ -53,6 +59,7 @@ yarn add react-dom  --dev
 ```
 
 <br />
+
 ### [webpack-dev-server](https://github.com/webpack/webpack-dev-server)  (将webpack与提供实时`重新加载`的开发服务器一起使用。这应该仅用于开发。)
 ```sh
 yarn add webpack-dev-server --dev
@@ -140,6 +147,7 @@ yarn add webpack-dev-server --dev
 ```
 
 <br />
+
 ### [html-webpack-plugin](https://github.com/jantimon/html-webpack-plugin) (简化HTML文件的创建，为`Webpack捆绑包`提供服务)
 ```sh
 yarn add html-webpack-plugin --dev
@@ -200,6 +208,7 @@ yarn add babel-preset-stage-0 --dev
 ```
 
 <br /><br />
+
 # 添加第三方 - 增加功能
 
 ### [weixin-js-sdk](https://github.com/yanxi-me/weixin-js-sdk)
@@ -208,6 +217,7 @@ yarn add weixin-js-sdk
 ```
 
 <br />
+
 ### [react-native-web-webview](https://www.npmjs.com/package/react-native-web-webview)
 ```sh
 yarn add react-native-web-webview
@@ -218,6 +228,7 @@ yarn add file-loade  --dev
 ---
 
 <br />
+
 ### [react-navigation](https://github.com/react-navigation/react-navigation)
 ```sh
 yarn add react-navigation
@@ -253,12 +264,14 @@ yarn add react-native-reanimated --dev
 ---
 
 <br />
+
 ### [react-native-md5](https://github.com/kmend/react-native-md5)  加密
 ```sh 
 yarn add react-native-md5
 ```
 
 <br />
+
 ### [react-native-popup-dialog](https://github.com/jacklam718/react-native-popup-dialog) 弹框
 ```sh
 yarn add react-native-popup-dialog 
