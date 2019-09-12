@@ -9,6 +9,7 @@ react-native-web: `0.10.0-alpha.2`
 ---
 
 <br />
+
 # web / h5 / 微信公众号
 react-native-web 生成 h5 需要添加哪些库?
 
@@ -22,6 +23,7 @@ yarn add react-native-web
 ```
 
 <br />
+
 ### [webpack](https://github.com/webpack/webpack)
 ```sh
 yarn add webpack --dev
@@ -34,6 +36,7 @@ yarn add react-native-web-image-loader --dev
 ```
 
 <br />
+
 ### [webpack-merge](https://github.com/survivejs/webpack-merge) (对多个`Webpack配置`进行合并)
 ```sh
 yarn add webpack-merge  --dev
@@ -42,6 +45,7 @@ yarn add react-dom  --dev
 ```
 
 <br />
+
 ### [webpack-dev-server](https://github.com/webpack/webpack-dev-server)  (将webpack与提供实时`重新加载`的开发服务器一起使用。这应该仅用于开发。)
 ```sh
 yarn add webpack-dev-server --dev
@@ -129,6 +133,7 @@ yarn add webpack-dev-server --dev
 ```
 
 <br />
+
 ### [html-webpack-plugin](https://github.com/jantimon/html-webpack-plugin) (简化HTML文件的创建，为`Webpack捆绑包`提供服务)
 ```sh
 yarn add html-webpack-plugin --dev
