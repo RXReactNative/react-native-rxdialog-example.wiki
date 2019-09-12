@@ -271,27 +271,3 @@ yarn add react-native-md5
 ```
 
 <br />
-
-### [react-native-popup-dialog](https://github.com/jacklam718/react-native-popup-dialog) 弹框
-```sh
-yarn add react-native-popup-dialog 
-
-#------------------------------------------
-# info Direct dependencies
-└─ react-native-popup-dialog@0.18.3
-# info All dependencies
-├─ babel-core@6.26.3
-├─ babel-generator@6.26.1
-├─ babel-helpers@6.24.1
-├─ babel-plugin-flow-react-proptypes@9.2.0
-├─ babel-register@6.26.0
-├─ babel-template@6.26.0
-├─ detect-indent@4.0.0
-├─ has-ansi@2.0.0
-├─ home-or-tmp@2.0.0
-├─ is-finite@1.0.2
-├─ react-native-popup-dialog@0.18.3
-├─ react-native-root-siblings@3.2.1
-├─ repeating@2.0.1
-└─ static-container@1.3.0
-```
